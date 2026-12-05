@@ -64,6 +64,23 @@
       "duration_minutes": 120
     },
     {
+      "id": "pieterjanpintens.army-of-the-damned",
+      "type": "campaign",
+      "name": "Army of the Damned",
+      "author": "pieterjanpintens",
+      "description": "All credits go to https://drive.google.com/drive/folders/1MyAVOpmtQsTEZbhckQKcOIjuOMUg2SzV",
+      "version": "1.1.2",
+      "url": "https://raw.githubusercontent.com/pieterjanpintens/descent-engine-community/main/packages/pieterjanpintens.army-of-the-damned/pieterjanpintens.army-of-the-damned-1.1.2.descentpkg",
+      "sha256": "f14c6ec696c1dee21e1cc2d6f85c2d3033f34f99cbe2e4e4cb43372b9044ef53",
+      "size_bytes": 23910240,
+      "languages": [
+        "en",
+        "es",
+        "nl"
+      ],
+      "duration_minutes": 120
+    },
+    {
       "id": "arutha.finding-the-lost-scroll",
       "type": "campaign",
       "name": "Finding the lost Scroll",
